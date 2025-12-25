@@ -1,0 +1,8 @@
+MD001,101,M1,10 units,Daily
+MD002,101,M2,500 mg,Twice Daily
+MD008,105,M1,10 units,Daily
+MD009,105,M3,5 mg,Daily
+MD003,102,M4,5 mg,Daily
+MD004,102,M6,50 mg,Daily
+MD005,103,M2,500 mg,Daily
+MD006,103,M3,5 mg,Daily
